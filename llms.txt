@@ -1,0 +1,7 @@
+# Заявка-Мастер
+
+> Конструктор обращения в поддержку Trust VPN: устройство, приложение, сеть, протокол, ошибка, что уже пробовали. Копирование и скачивание .txt.
+
+- [Заявка-Мастер](https://staxbern.github.io/support-master/): заполните поля и получите готовый текст для чата @trust_vpn_robot; черновик не сохраняется.
+- [Trust VPN](https://t.me/trust_vpn_robot?start=seo): 40+ серверов в 9 странах, VLESS Reality, gRPC, Hysteria2, 3 дня бесплатно.
+- [Все проекты](https://staxbern.github.io/tools/): хаб инструментов.

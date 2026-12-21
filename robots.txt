@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://staxbern.github.io/support-master/sitemap.xml
